@@ -9,7 +9,6 @@ public class Main {
         Car m3 = new Car(Make.BMW, "M3", Gearbox.MANUAL, Colour.GOLD, Bodystyle.CONVERTIBLE,
                 Condition.BRAND_NEW, 2025, 500, 2, 4, 40, 85000);
 
-
         Car cclass = new Car(Make.MERCEDES, "C-Class", Gearbox.AUTOMATIC, Colour.BLACK, Bodystyle.ESTATE,
                 Condition.USED, 2020, 255, 5, 4, 50, 35000);
 
@@ -24,7 +23,7 @@ public class Main {
 
 //        for (Car cars : Car.getCarDB()) {
 //            System.out.println(cars.toString() + "\n");
-//        }
+//        } note to self only to display all cars
         Inventory.searchCars(car -> car.getColour() == Colour.BLACK && car.getFuelCapacity() > 50)
                 .stream().map(Car::toString)
                 .forEach(System.out::println);
